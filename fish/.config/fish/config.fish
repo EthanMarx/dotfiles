@@ -14,3 +14,4 @@ alias vim="nvim"
 alias vi="nvim"
 
 
+set -U fish_greeting (set_color green)"Welcome, Etrain"
