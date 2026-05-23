@@ -13,6 +13,8 @@
 ---- MONITORS ----
 ------------------
 
+require("theme")
+
 -- See https://wiki.hypr.land/Configuring/Basics/Monitors/
 hl.monitor({
     output   = "",
@@ -28,7 +30,7 @@ hl.monitor({
 
 -- Set programs that you use
 local terminal    = "ghostty"
-local fileManager = "dolphin"
+local fileManager = "thunar"
 local menu        = "hyprlauncher"
 local browser     = "google-chrome-stable"
 local email		  = "betterbird"
@@ -46,6 +48,7 @@ local music		  = "spotify-launcher"
 --
 hl.on("hyprland.start", function ()
   hl.exec_cmd("hyprlock --immediate-render")
+  hl.exec_cmd("tinty init")
   hl.exec_cmd("gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'")
   hl.exec_cmd("nm-applet")
   hl.exec_cmd("waybar & hyprpaper")
@@ -105,11 +108,6 @@ hl.config({
 
         border_size = 2,
 
-        col = {
-            active_border   = { colors = {"rgba(33ccffee)", "rgba(00ff99ee)"}, angle = 45 },
-            inactive_border = "rgba(595959aa)",
-        },
-
         -- Set to true to enable resizing windows by clicking and dragging on borders and gaps
         resize_on_border = false,
 
@@ -131,7 +129,6 @@ hl.config({
             enabled      = true,
             range        = 4,
             render_power = 3,
-            color        = 0xee1a1a1a,
         },
 
         blur = {
@@ -360,6 +357,13 @@ local suppressMaximizeRule = hl.window_rule({
 })
 -- suppressMaximizeRule:set_enabled(false)
 
+hl.window_rule({
+    name = "thunar-float",
+    match = {class = "thunar"},
+    float = true,
+    stay_focused = false,
+    size = {800, 600},
+})
 
 hl.window_rule({
     name = "bluetui-float",

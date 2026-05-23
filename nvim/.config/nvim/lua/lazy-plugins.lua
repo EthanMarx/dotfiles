@@ -18,7 +18,6 @@ require('lazy').setup({
   require 'plugins.lspconfig',
   require 'plugins.conform',
   require 'plugins.blink-cmp',
-  require 'plugins.catpppuccin',
   require 'plugins.todo-comments',
   require 'plugins.mini',
   require 'plugins.treesitter',
@@ -26,6 +25,7 @@ require('lazy').setup({
   require 'plugins.indent_line',
   require 'plugins.autopairs',
   require 'plugins.nvim-tmux-navigation',
+  require 'plugins.tinty'
 }, {
   ui = {
     -- If you are using a Nerd Font: set icons to an empty table which will use the
