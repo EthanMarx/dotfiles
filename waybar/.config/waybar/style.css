@@ -33,30 +33,30 @@ window#waybar {
  * Specific Modules
  * ----------------------------------------------------- */
 #clock {
-    color: @base0F;
-    border-color: @base0F;
+    color: @base05;
+    border-color: @base04;
 }
 #bluetooth {
-    color: @base0D;
-    border-color: @base0D;
+    color: @base05;
+    border-color: @base04;
 }
 #network {
-    color: @base0B;
-    border-color: @base0B;
+    color: @base05;
+    border-color: @base04;
 }
 #custom-spotify {
-    color: #1db954;
-    border-color: #1db954;
+    color: @base05;
+    border-color: @base04;
 }
 #network.disconnected {
-    color: @base08;
-    border-color: @base08;
+    color: @base04;
+    border-color: @base04;
 }
 /* -----------------------------------------------------
  * Workspaces
  * ----------------------------------------------------- */
 #workspaces {
-    border-color: @base0E;
+    border-color: @base04;
     padding: 2px 6px;
 }
 #workspaces button {
@@ -80,8 +80,8 @@ window#waybar {
 }
 #workspaces button.active,
 #workspaces button.visible {
-    color: @base00; 
-    background-color: @base0E; 
+    color: @base05;
+    background-color: @base03;
     font-weight: bold;
     min-width: 40px;
 }
