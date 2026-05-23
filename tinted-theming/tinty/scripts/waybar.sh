@@ -6,7 +6,11 @@ OUT="$HOME/.config/waybar/colors.css"
 declare -A palette
 while read -r key hex; do
     palette[$key]="$hex"
-done < <(tinty list --json | jq -r ".[] | select(.id == \"$SCHEME\") | .palette | to_entries[] | \"\(.key) \(.value.hex | join(\"\"))\"")
+
+done < <(
+    { tinty list --json; tinty list --custom-schemes --json; } | \
+    jq -r ".[] | select(.id == \"$SCHEME\") | .palette | to_entries[] | \"\(.key) \(.value.hex | join(\"\"))\""
+)
 
 cat > "$OUT" << EOF
 @define-color base00    #${palette[base00]};
