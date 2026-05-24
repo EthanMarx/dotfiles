@@ -31,4 +31,10 @@ cat > "$OUT" << EOF
 @define-color base0F    #${palette[base0F]};
 EOF
 
-pkill -SIGUSR2 waybar
+BT=$(printf '\xef\x8a\x94')
+sed -i "s|<span color='#[0-9a-fA-F]*'>${BT}</span>|<span color='#${palette[base0D]}'>${BT}</span>|g" ~/.config/waybar/config
+
+WIFI=$(printf '\xef\x87\xab')
+sed -i "s|<span color='#[0-9a-fA-F]*'>${WIFI}</span>|<span color='#${palette[base0F]}'>${WIFI}</span>|g" ~/.config/waybar/config
+
+pkill waybar; waybar &

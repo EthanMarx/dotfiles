@@ -20,21 +20,20 @@
         "format-alt": "{:%I:%M %p}"
     },
     "bluetooth": {
-		"format-on": "",
-		"format-connected": " {device_battery_percentage}%",
-		"format-connected": " {device_battery_percentage}%",
+		"format-on": "<span color='#89b4fa'></span>",
+		"format-connected": "<span color='#89b4fa'></span> {device_battery_percentage}%",
 		"tooltip-format": "{device_alias}",
 		"on-click": "bash -c 'bluetoothctl power on >/dev/null; sleep 0.3; ghostty --class=bluetui.float -e bluetui'"
     },
     "custom/spotify": {
         "exec": "~/.config/waybar/scripts/spotify.sh",
         "on-click": "playerctl play-pause --player=spotify",
-        "escape": true
+        "markup": true
     },
     "network": {
-		"format-wifi": "  {essid}",
+		"format-wifi": "<span color='#f2cdcd'></span>  {essid}",
 		"tooltip": false,
-		"format-disconnected": "  Disconnected",
+		"format-disconnected": "<span color='#f2cdcd'></span>  Disconnected",
 		"on-click": "ghostty --class=nmtui.float -e nmtui"
     }
 

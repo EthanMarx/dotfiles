@@ -23,7 +23,7 @@ window#waybar {
 #workspaces,
 #custom-spotify {
     background-color: @base01; 
-    border: 2px solid; 
+    border: 1px solid; 
     padding: 2px 14px;
     margin: 4px 4px;
     border-radius: 15px;
@@ -38,15 +38,15 @@ window#waybar {
 }
 #bluetooth {
     color: @base05;
-    border-color: @base04;
+    border-color: @base0D;
 }
 #network {
     color: @base05;
-    border-color: @base04;
+    border-color: @base0F;
 }
 #custom-spotify {
     color: @base05;
-    border-color: @base04;
+    border-color: @base0B;
 }
 #network.disconnected {
     color: @base04;
