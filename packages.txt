@@ -2,6 +2,7 @@
 acpid
 alacritty
 alsa-utils
+archlinux-xdg-menu
 amd-ucode
 base
 base-devel
