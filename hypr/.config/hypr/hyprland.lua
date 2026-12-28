@@ -23,6 +23,15 @@ hl.monitor({
     scale    = 1.33,
 })
 
+hl.window_rule({
+    name = "sfml",
+    match = { class = "sfml" },
+    float = true,
+    no_max_size = true,
+    center = true,
+	rounding = 0,
+	border_size = 0
+})
 
 ---------------------
 ---- MY PROGRAMS ----
@@ -47,12 +56,12 @@ local music		  = "spotify-launcher"
 --
 --
 hl.on("hyprland.start", function ()
-  hl.exec_cmd("hyprlock --immediate-render")
+  -- hl.exec_cmd("hyprlock --immediate-render")
   hl.exec_cmd("tinty init")
   hl.exec_cmd("gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'")
   hl.exec_cmd("nm-applet")
   hl.exec_cmd("waybar & hyprpaper")
-  hl.exec_cmd("hypridle")
+  -- hl.exec_cmd("hypridle")
   hl.exec_cmd("wl-paste --type text --watch cliphist store")
   hl.exec_cmd(terminal, {workspace = "1"})
   hl.exec_cmd(browser, {workspace = "2 silent"})
