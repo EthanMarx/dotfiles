@@ -9,3 +9,5 @@ background-opacity = 0.9
 # Set `theme` to "tinted-theming":
 theme = "tinted-theming"
 
+# Highlighting text copies to the system clipboard as well as the primary selection
+copy-on-select = both
